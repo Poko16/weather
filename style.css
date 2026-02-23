@@ -1,0 +1,32 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #004080;
+    text-shadow: 1px 1px 2px #aaa;
+    margin-bottom: 20px;
+}
+
+pre#output {
+    background: #f0f8ff;      /* лёгкий фон для блока */
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: left;
+    font-size: 16px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+span.time {
+    font-weight: bold;
+    color: #00796b;  /* зелёный для времени */
+}
+
+span.temp {
+    color: #d32f2f;  /* красный для температуры */
+    font-weight: bold;
+}
